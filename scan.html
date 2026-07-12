@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Nutrition Scan | Poshan Path</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        <i class="fa-solid fa-heart-pulse"></i>
+        <h2>POSHAN PATH</h2>
+    </div>
+
+    <p>AI Assisted Nutrition Screening</p>
+
+</header>
+
+<section class="scan-container">
+
+    <h2>
+        <i class="fa-solid fa-camera"></i>
+        AI Nutrition Screening
+    </h2>
+
+    <div class="camera-box">
+
+        <i class="fa-solid fa-camera-retro"></i>
+
+        <p>Camera Preview</p>
+
+    </div>
+
+    <input type="file" id="childImage" accept="image/*">
+
+    <br><br>
+
+    <button class="scan-btn" id="startScan">
+        <i class="fa-solid fa-robot"></i>
+        Start AI Scan
+    </button>
+
+    <div class="result-card">
+
+        <h3>Screening Result</h3>
+
+        <p><b>Estimated Age:</b> 4 Years</p>
+
+        <p><b>Gender:</b> Female</p>
+
+        <p><b>Nutrition Risk:</b></p>
+
+        <div class="risk high">
+            🔴 HIGH RISK
+        </div>
+
+        <p><b>Possible Indicators</b></p>
+
+        <ul>
+            <li>✓ Visible Thinness</li>
+            <li>✓ Possible Severe Wasting</li>
+            <li>✓ Low Muscle Mass</li>
+        </ul>
+
+        <div class="note">
+            ⚠ This is an AI-assisted preliminary assessment only.
+            Final diagnosis must be confirmed by trained health professionals.
+        </div>
+
+        <button id="recommendationBtn">
+            Proceed to Recommendation
+        </button>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>&copy; 2026 Poshan Path | Government Nutrition Monitoring Prototype</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

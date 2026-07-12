@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Child | Poshan Path</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        <i class="fa-solid fa-heart-pulse"></i>
+        <h2>POSHAN PATH</h2>
+    </div>
+
+    <p>Child Reporting Portal</p>
+
+</header>
+
+<section class="form-container">
+
+    <h2>
+        <i class="fa-solid fa-file-circle-plus"></i>
+        Report an Undernourished Child
+    </h2>
+
+    <form id="reportForm">
+
+        <label for="reporterName">Reporter Name</label>
+        <input
+            type="text"
+            id="reporterName"
+            name="reporterName"
+            placeholder="Enter your name"
+            required
+        >
+
+        <label for="mobile">Mobile Number</label>
+        <input
+            type="tel"
+            id="mobile"
+            name="mobile"
+            placeholder="Enter mobile number"
+            required
+        >
+
+        <label for="childName">Child Name (if known)</label>
+        <input
+            type="text"
+            id="childName"
+            name="childName"
+            placeholder="Child's name"
+        >
+
+        <label for="age">Approximate Age</label>
+        <input
+            type="number"
+            id="age"
+            name="age"
+            placeholder="Age"
+        >
+
+        <label for="gender">Gender</label>
+
+        <select id="gender" name="gender">
+            <option value="">Select</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Unknown</option>
+        </select>
+
+        <label for="photo">Upload Child Photo</label>
+        <input
+            type="file"
+            id="photo"
+            name="photo"
+            accept="image/*"
+            required
+        >
+
+        <label for="location">Current Address / Landmark</label>
+        <textarea
+            id="location"
+            name="location"
+            placeholder="Enter location"
+            required
+        ></textarea>
+
+        <label>GPS Location</label>
+
+        <button type="button" id="captureLocation">
+            <i class="fa-solid fa-location-crosshairs"></i>
+            Capture Location
+        </button>
+
+        <br><br>
+
+        <label for="parents">Does the child have parents?</label>
+
+        <select id="parents" name="parents">
+            <option value="">Select</option>
+            <option>Yes</option>
+            <option>No (Orphan)</option>
+            <option>Unknown</option>
+        </select>
+
+        <label for="status">Current Situation</label>
+
+        <select id="status" name="status">
+            <option value="">Select</option>
+            <option>Lives with Parents</option>
+            <option>Street Child</option>
+            <option>Homeless</option>
+            <option>Shelter Home</option>
+        </select>
+
+        <label for="condition">Medical Condition</label>
+
+        <select id="condition" name="condition">
+            <option value="">Select</option>
+            <option>Looks Healthy</option>
+            <option>Moderately Weak</option>
+            <option>Severely Weak</option>
+            <option>Unconscious / Emergency</option>
+        </select>
+
+        <br><br>
+
+        <button type="submit" id="submitReport">
+            Proceed to AI Screening
+        </button>
+
+    </form>
+
+</section>
+
+<footer>
+    <p>&copy; 2026 Poshan Path | Government Nutrition Monitoring Prototype</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

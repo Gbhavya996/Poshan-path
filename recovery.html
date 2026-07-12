@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recovery Tracker | Poshan Path</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        <i class="fa-solid fa-heart-pulse"></i>
+        <h2>POSHAN PATH</h2>
+    </div>
+
+    <p>Child Recovery Monitoring</p>
+
+</header>
+
+<section class="tracker">
+
+    <h2>
+        <i class="fa-solid fa-chart-line"></i>
+        Recovery Tracker
+    </h2>
+
+    <div class="profile">
+
+        <h3>Child Profile</h3>
+
+        <p><b>Child ID:</b> PP-2026-00145</p>
+        <p><b>Name:</b> Rahul</p>
+        <p><b>Age:</b> 4 Years</p>
+        <p><b>Village:</b> ABC Village</p>
+        <p><b>Status:</b> <span class="critical">Under Treatment</span></p>
+
+    </div>
+
+    <div class="progress">
+
+        <h3>Recovery Progress</h3>
+
+        <div class="progress-bar">
+            <div class="progress-fill">
+                72%
+            </div>
+        </div>
+
+    </div>
+
+    <div class="health">
+
+        <h3>Health Record</h3>
+
+        <table>
+
+            <tr>
+                <th>Parameter</th>
+                <th>Before</th>
+                <th>Current</th>
+            </tr>
+
+            <tr>
+                <td>Weight</td>
+                <td>8.4 kg</td>
+                <td>10.3 kg</td>
+            </tr>
+
+            <tr>
+                <td>Height</td>
+                <td>88 cm</td>
+                <td>90 cm</td>
+            </tr>
+
+            <tr>
+                <td>MUAC</td>
+                <td>10.8 cm</td>
+                <td>12.2 cm</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+    <div class="visits">
+
+        <h3>Follow-up Visits</h3>
+
+        <ul>
+            <li>✅ Week 1 Completed</li>
+            <li>✅ Week 2 Completed</li>
+            <li>✅ Week 3 Completed</li>
+            <li>⏳ Week 4 Scheduled</li>
+            <li>⏳ Week 5 Pending</li>
+        </ul>
+
+    </div>
+
+    <div class="nutrition">
+
+        <h3>Nutrition Support</h3>
+
+        <ul>
+            <li>🥛 High Protein Diet</li>
+            <li>🥚 Eggs</li>
+            <li>🥜 Groundnut Mix</li>
+            <li>🥣 Therapeutic Food</li>
+            <li>💊 Iron & Vitamin Supplements</li>
+        </ul>
+
+    </div>
+
+    <div class="prediction">
+
+        <h3>AI Recovery Prediction</h3>
+
+        <div class="predict">
+            🟢 Recovery Probability<br>
+            <strong>92%</strong><br><br>
+
+            Expected Recovery<br>
+            <strong>21 Days</strong>
+        </div>
+
+    </div>
+
+    <div class="buttons">
+
+        <button id="updateVisitBtn">
+            Update Visit
+        </button>
+
+        <button class="secondary" id="reportBtn">
+            Generate Health Report
+        </button>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>&copy; 2026 Poshan Path | Government Nutrition Monitoring Prototype</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

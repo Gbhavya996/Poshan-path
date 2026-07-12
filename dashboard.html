@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Authority Dashboard | Poshan Path</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        <i class="fa-solid fa-heart-pulse"></i>
+        <h2>POSHAN PATH</h2>
+    </div>
+
+    <p>District Nutrition Monitoring Dashboard</p>
+
+</header>
+
+<section class="dashboard">
+
+    <h2>
+        <i class="fa-solid fa-chart-pie"></i>
+        District Control Centre
+    </h2>
+
+    <div class="dashboard-cards">
+
+        <div class="dash-card">
+            <i class="fa-solid fa-child"></i>
+            <h3>1,286</h3>
+            <p>Total Children Reported</p>
+        </div>
+
+        <div class="dash-card">
+            <i class="fa-solid fa-user-check"></i>
+            <h3>1,015</h3>
+            <p>Verified Cases</p>
+        </div>
+
+        <div class="dash-card">
+            <i class="fa-solid fa-heart-circle-check"></i>
+            <h3>742</h3>
+            <p>Recovered</p>
+        </div>
+
+        <div class="dash-card">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <h3>42</h3>
+            <p>Critical Cases</p>
+        </div>
+
+    </div>
+
+    <div class="dashboard-grid">
+
+        <div class="panel">
+
+            <h3>Case Distribution</h3>
+
+            <table>
+                <tr>
+                    <th>Service</th>
+                    <th>Children</th>
+                </tr>
+
+                <tr>
+                    <td>👶 Anganwadi</td>
+                    <td>450</td>
+                </tr>
+
+                <tr>
+                    <td>🏥 Government Hospital</td>
+                    <td>215</td>
+                </tr>
+
+                <tr>
+                    <td>🥣 Nutrition Rehabilitation Centre</td>
+                    <td>163</td>
+                </tr>
+
+                <tr>
+                    <td>🤝 NGO Support</td>
+                    <td>187</td>
+                </tr>
+            </table>
+
+        </div>
+
+        <div class="panel">
+
+            <h3>Priority Alerts</h3>
+
+            <div class="alert red">
+                🔴 12 Emergency Cases
+            </div>
+
+            <div class="alert orange">
+                🟠 35 Pending Verification
+            </div>
+
+            <div class="alert green">
+                🟢 58 Successfully Recovered
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="map-box">
+
+        <h3>District Nutrition Heat Map</h3>
+
+        <div class="map-placeholder">
+            🗺️ District Map
+
+            <br><br>
+
+            🔴 High Risk Villages<br>
+            🟡 Medium Risk<br>
+            🟢 Healthy Areas
+        </div>
+
+    </div>
+
+    <div class="workflow">
+
+        <h3>Today's Workflow</h3>
+
+        <div class="flow">
+            📥 New Reports → ✅ Verified → 🏥 Assigned → 📍 Monitoring → 🎉 Recovery
+        </div>
+
+    </div>
+
+    <div class="actions">
+
+        <button id="downloadReport">
+            Download District Report
+        </button>
+
+        <button class="secondary" id="monthlyReport">
+            Generate Monthly Report
+        </button>
+
+        <button id="exportCsv">
+            Export CSV
+        </button>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>&copy; 2026 Poshan Path | District Monitoring System</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
